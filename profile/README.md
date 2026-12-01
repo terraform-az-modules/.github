@@ -5,6 +5,7 @@
 
 <h1 align="center">Terraform Azure Modules</h1>
 <p align="center"><em>Reusable, secure, and production-ready Terraform modules for Microsoft Azure.</em></p>
+<p align="center">Maintained by <a href="https://clouddrove.com/open-source">CloudDrove</a>: 200+ open-source Terraform modules for AWS, Azure, GCP, DigitalOcean, Cloudflare and Hetzner Cloud.</p>
 
 ---
 
